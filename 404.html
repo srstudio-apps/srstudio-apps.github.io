@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-title-ko="404 — 페이지를 찾을 수 없습니다 | 에스알스튜디오" data-title-en="404 — Page Not Found | SR Studio">404 — 페이지를 찾을 수 없습니다 | 에스알스튜디오</title>
+  <title data-title-ko="404 — 페이지를 찾을 수 없습니다 | SR Studio" data-title-en="404 — Page Not Found | SR Studio">404 — 페이지를 찾을 수 없습니다 | SR Studio</title>
   <link rel="stylesheet" href="/styles.css">
   <script src="/lang.js"></script>
 </head>
@@ -11,11 +11,37 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
-        <span class="brand-mark" aria-hidden="true">SR</span>
-        <span>에스알스튜디오 (SR Studio)</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>SR Studio</span>
       </a>
 
       <div class="nav-group">
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li>
+              <a href="/#philosophy">
+                <span data-lang="ko">만드는 방식</span>
+                <span data-lang="en">How We Build</span>
+              </a>
+            </li>
+            <li>
+              <a href="/#product">BogoVoca</a>
+            </li>
+            <li>
+              <a href="/#contact">
+                <span data-lang="ko">문의</span>
+                <span data-lang="en">Contact</span>
+              </a>
+            </li>
+            <li>
+              <a href="/privacy.html">
+                <span data-lang="ko">개인정보처리방침</span>
+                <span data-lang="en">Privacy</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
         <div class="lang-toggle" role="group" aria-label="Language toggle">
           <button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="true">KO</button>
           <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
@@ -25,18 +51,18 @@
   </header>
 
   <main class="error-main">
-    <div class="container" style="display:grid;place-items:center;">
-      <section class="error-card">
-        <div class="error-code">404</div>
+    <div class="container">
+      <section class="error-box">
+        <div class="error-code">ERROR 404</div>
         <h1>
           <span data-lang="ko">페이지를 찾을 수 없습니다</span>
           <span data-lang="en">Page Not Found</span>
         </h1>
         <p>
           <span data-lang="ko">요청하신 페이지가 이동되었거나 존재하지 않습니다. 홈 또는 개인정보처리방침 페이지로 이동해 주세요.</span>
-          <span data-lang="en">The page you requested could not be found. Please return to the home page or view our Privacy Policy.</span>
+          <span data-lang="en">The page you requested could not be found. Return to the home page or view our Privacy Policy.</span>
         </p>
-        <div class="error-actions">
+        <div class="hero-actions">
           <a class="btn btn-primary" href="/">
             <span data-lang="ko">홈으로 돌아가기</span>
             <span data-lang="en">Back to Home</span>
@@ -52,13 +78,14 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 에스알스튜디오 (SR Studio). All rights reserved.</div>
+      <div>© 2026 SR Studio (에스알스튜디오)</div>
       <div class="footer-links">
         <a href="mailto:support.srstudio@gmail.com">support.srstudio@gmail.com</a>
         <a href="/privacy.html">
           <span data-lang="ko">개인정보처리방침</span>
-          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="en">Privacy</span>
         </a>
+        <a href="https://github.com/srstudio-apps" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </footer>
