@@ -1,0 +1,3 @@
+# Google AdMob app-ads.txt for SR Studio (https://srstudio-apps.github.io/)
+# Replace with your AdMob publisher line once your AdMob account is active:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
