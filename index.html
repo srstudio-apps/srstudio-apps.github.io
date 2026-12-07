@@ -4,9 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-title-ko="SR Studio (에스알스튜디오) — 온디바이스 AI 모바일 스튜디오" data-title-en="SR Studio — On-Device AI Mobile Studio">SR Studio (에스알스튜디오) — 온디바이스 AI 모바일 스튜디오</title>
-  <meta name="description" content="SR Studio (에스알스튜디오) builds fast, privacy-first on-device AI mobile apps starting with BogoVoca.">
+  <meta name="description" content="SR Studio (See &amp; Recognize) builds practical, privacy-first on-device AI mobile apps starting with BogoVoca.">
   <link rel="stylesheet" href="styles.css">
   <script src="lang.js"></script>
+  <script src="motion.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -55,19 +56,28 @@
     <!-- Hero Declaration -->
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">SR STUDIO — ON-DEVICE AI</span>
+        <span class="eyebrow">SR STUDIO — SEE &amp; RECOGNIZE</span>
 
         <h1>
-          <span data-lang="ko">기기 안에서 완결되는<br>정제된 AI 학습 경험을 만듭니다.</span>
-          <span data-lang="en">Focused mobile software,<br>powered by on-device AI.</span>
+          <span data-lang="ko">기기 위에서 바로 작동하는<br>실용적인 AI 앱.</span>
+          <span data-lang="en">Practical intelligence,<br>built to run on your device.</span>
         </h1>
 
         <p class="hero-sub">
           <span data-lang="ko">
-            SR Studio(에스알스튜디오)는 카메라 프레임 전송이나 계정 가입 없이, 스마트폰 자체에서 즉시 반응하는 실용적인 언어 학습 도구를 설계합니다.
+            SR Studio(에스알스튜디오)는 카메라 프레임 전송이나 계정 가입 없이, 스마트폰 자체에서 즉시 반응하는 온디바이스 AI 도구를 설계합니다.
           </span>
           <span data-lang="en">
-            SR Studio crafts responsive, privacy-first mobile learning tools that run AI inference locally on your phone—without server uploads or account friction.
+            SR Studio crafts responsive, privacy-first mobile tools that run AI inference locally on your phone—without server uploads or account friction.
+          </span>
+        </p>
+
+        <p class="hero-meaning">
+          <span data-lang="ko">
+            <strong>SR</strong>은 'See &amp; Recognize(보고 인식하다)'를 뜻합니다. 일상을 바라보는 시선에서 배움과 유용함을 길어 올리는 도구를 만듭니다.
+          </span>
+          <span data-lang="en">
+            <strong>SR</strong> stands for "See &amp; Recognize." We build tools that turn everyday observation into effortless learning and utility.
           </span>
         </p>
 
@@ -80,6 +90,69 @@
             <span data-lang="ko">개인정보처리방침</span>
             <span data-lang="en">Privacy Policy</span>
           </a>
+        </div>
+
+        <!-- SR Studio Geometric Logo & Interactive Orbital Viewfinder -->
+        <div class="sr-stage" data-sr-stage aria-label="SR Studio geometric logo and orbital viewfinder">
+          <div class="sr-lens-wrap">
+            <svg class="sr-svg" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sr-logo-title">
+              <title id="sr-logo-title">SR Studio — See &amp; Recognize Geometric Emblem</title>
+
+              <!-- Outer Viewfinder Corner Brackets -->
+              <g class="sr-brackets">
+                <path d="M26 52V26H52" stroke="#09090B" stroke-width="2" stroke-linecap="square" />
+                <path d="M208 26H234V52" stroke="#09090B" stroke-width="2" stroke-linecap="square" />
+                <path d="M26 208V234H52" stroke="#09090B" stroke-width="2" stroke-linecap="square" />
+                <path d="M208 234H234V208" stroke="#09090B" stroke-width="2" stroke-linecap="square" />
+
+                <!-- Subtle Hairline Crosshair Ticks -->
+                <line x1="130" y1="22" x2="130" y2="32" stroke="#D4D4D8" stroke-width="1.25" />
+                <line x1="130" y1="228" x2="130" y2="238" stroke="#D4D4D8" stroke-width="1.25" />
+                <line x1="22" y1="130" x2="32" y2="130" stroke="#D4D4D8" stroke-width="1.25" />
+                <line x1="228" y1="130" x2="238" y2="130" stroke="#D4D4D8" stroke-width="1.25" />
+              </g>
+
+              <!-- Outer Tilted Orbital Ring + Cyan Focus Node -->
+              <g class="sr-orbit-outer">
+                <g transform="rotate(-24 130 130)">
+                  <ellipse cx="130" cy="130" rx="94" ry="42" stroke="#D4D4D8" stroke-width="1.25" />
+                  <circle cx="224" cy="130" r="7.5" fill="rgba(48, 176, 237, 0.16)" />
+                  <circle cx="224" cy="130" r="3.5" fill="#30B0ED" />
+                </g>
+              </g>
+
+              <!-- Inner Tilted Orbital Ring + Tracking Node -->
+              <g class="sr-orbit-inner">
+                <g transform="rotate(32 130 130)">
+                  <ellipse cx="130" cy="130" rx="76" ry="33" stroke="#09090B" stroke-opacity="0.22" stroke-width="1.15" stroke-dasharray="4 4" />
+                  <circle cx="54" cy="130" r="2.75" fill="#09090B" />
+                </g>
+              </g>
+
+              <!-- Center Geometric Plate -->
+              <circle cx="130" cy="130" r="46" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+
+              <!-- Geometric SR Monogram -->
+              <g stroke="#09090B" stroke-width="4.25" stroke-linecap="square" stroke-linejoin="miter">
+                <!-- S -->
+                <path d="M120 112H102C97.5817 112 94 115.582 94 120V122C94 126.418 97.5817 130 102 130H114C118.418 130 122 133.582 122 138V140C122 144.418 118.418 148 114 148H94" />
+                <!-- R -->
+                <path d="M135 148V112H151C156.523 112 161 116.477 161 122C161 127.523 156.523 132 151 132H135" />
+                <path d="M148 132L162 148" />
+              </g>
+
+              <!-- Glowing/Pulsing Cyan Focus Dot -->
+              <g class="sr-focus-dot">
+                <circle cx="171" cy="111" r="8.5" fill="rgba(48, 176, 237, 0.2)" />
+                <circle cx="171" cy="111" r="4" fill="#30B0ED" />
+              </g>
+            </svg>
+          </div>
+
+          <div class="sr-stage-caption">
+            <span class="sr-stage-dot" aria-hidden="true"></span>
+            <span>See &amp; Recognize · On-Device Focus</span>
+          </div>
         </div>
       </div>
     </section>
