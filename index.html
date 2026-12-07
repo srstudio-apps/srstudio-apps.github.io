@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-title-ko="SR Studio (에스알스튜디오) — 온디바이스 AI 모바일 스튜디오" data-title-en="SR Studio — On-Device AI Mobile Studio">SR Studio (에스알스튜디오) — 온디바이스 AI 모바일 스튜디오</title>
   <meta name="description" content="SR Studio (See &amp; Recognize) builds practical, privacy-first on-device AI mobile apps starting with BogoVoca.">
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="stylesheet" href="styles.css">
   <script src="lang.js"></script>
   <script src="motion.js" defer></script>
@@ -13,7 +14,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">
-        <span class="brand-dot" aria-hidden="true"></span>
+        <img src="assets/sr-symbol.png" alt="" class="brand-mark" />
         <span>SR Studio</span>
       </a>
 
@@ -116,8 +117,10 @@
               <g class="sr-orbit-outer">
                 <g transform="rotate(-24 130 130)">
                   <ellipse cx="130" cy="130" rx="94" ry="42" stroke="#D4D4D8" stroke-width="1.25" />
-                  <circle cx="224" cy="130" r="7.5" fill="rgba(48, 176, 237, 0.16)" />
-                  <circle cx="224" cy="130" r="3.5" fill="#30B0ED" />
+                  <g class="sr-focus-dot">
+                    <circle cx="224" cy="130" r="7.5" fill="rgba(48, 176, 237, 0.16)" />
+                    <circle cx="224" cy="130" r="3.5" fill="#30B0ED" />
+                  </g>
                 </g>
               </g>
 
@@ -128,25 +131,8 @@
                   <circle cx="54" cy="130" r="2.75" fill="#09090B" />
                 </g>
               </g>
-
-              <!-- Center Geometric Plate -->
-              <circle cx="130" cy="130" r="46" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
-
-              <!-- Geometric SR Monogram -->
-              <g stroke="#09090B" stroke-width="4.25" stroke-linecap="square" stroke-linejoin="miter">
-                <!-- S -->
-                <path d="M120 112H102C97.5817 112 94 115.582 94 120V122C94 126.418 97.5817 130 102 130H114C118.418 130 122 133.582 122 138V140C122 144.418 118.418 148 114 148H94" />
-                <!-- R -->
-                <path d="M135 148V112H151C156.523 112 161 116.477 161 122C161 127.523 156.523 132 151 132H135" />
-                <path d="M148 132L162 148" />
-              </g>
-
-              <!-- Glowing/Pulsing Cyan Focus Dot -->
-              <g class="sr-focus-dot">
-                <circle cx="171" cy="111" r="8.5" fill="rgba(48, 176, 237, 0.2)" />
-                <circle cx="171" cy="111" r="4" fill="#30B0ED" />
-              </g>
             </svg>
+            <img src="assets/sr-symbol.png" alt="SR Studio Logo" class="sr-logo-img" />
           </div>
 
           <div class="sr-stage-caption">
